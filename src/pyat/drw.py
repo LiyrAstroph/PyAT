@@ -164,11 +164,11 @@ def drw_modeling(t, y, yerr, doshow=False, return_prob=False):
     sampler.reset()
     sampler.run_mcmc(p0, 2000)
 
-    sample = sampler.flatchain
+    sample = sampler.get_chain(flat=True)
     sample[:, 0] =  sample[:, 0]*0.5 - np.log(10.0**scale)
     sample[:, 1] = -sample[:, 1]
 
-    prob = sampler.flatlnprobability
+    prob = sampler.get_log_prob(flat=True)
     params_bestfit = sample[np.argmax(prob), :]
 
     if doshow:

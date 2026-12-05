@@ -85,5 +85,5 @@ fig.savefig("iccf.jpg", dpi=300)
 tau, sigma, fig_sigma = pyat.iccf_sigma_null(lc1[:, 0], lc1[:, 1], lc1[:, 2], 
                     lc2[:, 0], lc2[:, 1], lc2[:, 2], 
                     ntau, tau_beg, tau_end, gapx=None, gapy=None, 
-                    doshow=True)
+                    doshow=True, return_fig=True)
 fig_sigma.savefig("sigma_null.jpg", dpi=300)
