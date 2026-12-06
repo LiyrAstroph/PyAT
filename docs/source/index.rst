@@ -37,3 +37,4 @@ Reference: `Li, Y.-R. & Wang, J.-M., 2026, ApJ, in press <http://arxiv.org/abs/2
    lc_rebin.rst
    spec_rebin.rst
    drw.rst
+   remove_outliers.rst
