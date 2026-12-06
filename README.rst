@@ -29,8 +29,19 @@ Read `the documentation <https://pyat.readthedocs.io>`_
 To install PyAT, use the terminal command 
 
 .. code-block:: python
-    
+    #option 1: install PyAT from PyPI (if available)
+    python -m pip install pyatools
+
+    #note: the package name is `pyatools` instead of `pyat` 
+    #      to avoid conflict with other packages.
+
+    #option 2: download the source code and run
     python setup.py install --user
     # or
     python -m pip install .
+
+    #option 3: install PyAT directly from the GitHub repository
+    python -m pip install git+https://github.com/yanrongli/PyAT.git
+
+    
   

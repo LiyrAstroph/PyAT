@@ -1,5 +1,6 @@
 *.*
 !README.rst
+!MANIFEST.rst
 !pyproject.toml
 !setup.py
 !src/

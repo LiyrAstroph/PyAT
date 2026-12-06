@@ -26,8 +26,13 @@ One can install them using pip:
 
 Installation
 ============
+One can use pip to install PyAT. Note that the package name is `pyatools` 
+instead of `pyat` to avoid conflict with other packages in PyPI. 
 
-One can install PyAT from the source code as follows:
+.. code-block:: bash 
+    pip install pyatools 
+
+Alternatively, one can install PyAT from the source code as follows:
 
 .. code-block:: bash
 

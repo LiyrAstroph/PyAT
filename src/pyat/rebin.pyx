@@ -22,7 +22,7 @@ from libc.math cimport sqrt
 cpdef double get_sig_mean(np.ndarray[double, ndim=1] x, np.ndarray[double, ndim=1] y, double tb):
 
   # first check if x is monotonously increasing
-  dx = x[1:] - x[:-1]
+  dx = x[1:] - x[:len(x)-1]
   if np.count_nonzero(dx < 0) > 0:
     raise ValueError("time is not monotonously increasing.")
 
@@ -57,7 +57,7 @@ cpdef double get_sig_mean(np.ndarray[double, ndim=1] x, np.ndarray[double, ndim=
 cpdef rebin(np.ndarray[double, ndim=1] x, np.ndarray[double, ndim=1] y, np.ndarray[double, ndim=1] ye, double tb):
    
   # first check if x is monotonously increasing
-  dx = x[1:] - x[:-1]
+  dx = x[1:] - x[:len(x)-1]
   if np.count_nonzero(dx < 0) > 0:
     raise ValueError("time is not monotonously increasing.")
 
@@ -105,7 +105,7 @@ cpdef void rebin_sig(np.ndarray[double, ndim=1] x, np.ndarray[double, ndim=1] y,
                      np.ndarray[double, ndim=1] xc, np.ndarray[double, ndim=1] yc, np.ndarray[double, ndim=1] yerr):
   
   # first check if x is monotonously increasing
-  dx = x[1:] - x[:-1]
+  dx = x[1:] - x[:len(x)-1]
   if np.count_nonzero(dx < 0) > 0:
     raise ValueError("time is not monotonously increasing.")
     
@@ -165,7 +165,7 @@ cpdef void rebin_sig(np.ndarray[double, ndim=1] x, np.ndarray[double, ndim=1] y,
 cpdef get_size_sig(np.ndarray[double, ndim=1] x, np.ndarray[double, ndim=1] y, np.ndarray[double, ndim=1] ye, double tb):
   
   # first check if x is monotonously increasing
-  dx = x[1:] - x[:-1]
+  dx = x[1:] - x[:len(x)-1]
   if np.count_nonzero(dx < 0) > 0:
     raise ValueError("time is not monotonously increasing.")
     

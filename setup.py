@@ -36,7 +36,7 @@ extensions = cythonize([
 ])
 
 setup(
-    name="pyat",
+    name="pyatools",
     version="0.1.0",
     author="Yan-Rong Li",
     packages=["pyat", "pyat.template"],
